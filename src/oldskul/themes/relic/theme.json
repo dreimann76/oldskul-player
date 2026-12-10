@@ -1,0 +1,132 @@
+{
+  "name": "relic",
+  "display_name": "OldSkul Relic",
+  "colors": {
+    "window_bg": "#1B1917",
+    "panel_bg": "#27221D",
+    "text_primary": "#EAD7B4",
+    "text_secondary": "#B8A68A",
+    "accent": "#E2A543",
+    "accent_hover": "#FFD185",
+    "button_bg": "#27221D",
+    "button_hover_bg": "#33291F",
+    "button_pressed_bg": "#19140F",
+    "button_disabled_fg": "#756E61",
+    "button_disabled_bg": "#141713",
+    "border": "#7B5830",
+    "menu_bg": "#241D18",
+    "status_bg": "#241D18",
+    "lcd_bg": "#0A1510",
+    "lcd_fg": "#F5B83D",
+    "lcd_inset_top": "#030806",
+    "lcd_inset_bottom": "#273A2B",
+    "scanline": "#1C2A1E",
+    "slider_track": "#0F1311",
+    "slider_handle": "#EDB95E",
+    "spectrum_bg": "#0A100C",
+    "peak_indicator": "#FFE6A3",
+    "selection_bg": "#8C5C1E",
+    "selection_fg": "#FFF2D5"
+  },
+  "fonts": {
+    "ui_family": "Segoe UI, Inter, sans-serif",
+    "ui_size": 10,
+    "mono_family": "Consolas, Courier New, monospace",
+    "title_size": 11,
+    "time_size": 10,
+    "meta_size": 9
+  },
+  "assets": {
+    "background_tile": "assets/forged-metal.svg",
+    "icon_prev": "assets/previous-normal.svg",
+    "icon_play": "assets/play-normal.svg",
+    "icon_pause": "assets/pause-normal.svg",
+    "icon_stop": "assets/stop-normal.svg",
+    "icon_next": "assets/next-normal.svg",
+    "icon_speaker": "assets/volume-normal.svg",
+    "icon_muted": "assets/mute-normal.svg",
+
+    "icon_prev_hover": "assets/previous-hover.svg",
+    "icon_prev_pressed": "assets/previous-pressed.svg",
+    "icon_prev_disabled": "assets/previous-disabled.svg",
+    "icon_play_hover": "assets/play-hover.svg",
+    "icon_play_pressed": "assets/play-pressed.svg",
+    "icon_play_disabled": "assets/play-disabled.svg",
+    "icon_pause_hover": "assets/pause-hover.svg",
+    "icon_pause_pressed": "assets/pause-pressed.svg",
+    "icon_pause_disabled": "assets/pause-disabled.svg",
+    "icon_stop_hover": "assets/stop-hover.svg",
+    "icon_stop_pressed": "assets/stop-pressed.svg",
+    "icon_stop_disabled": "assets/stop-disabled.svg",
+    "icon_next_hover": "assets/next-hover.svg",
+    "icon_next_pressed": "assets/next-pressed.svg",
+    "icon_next_disabled": "assets/next-disabled.svg",
+    "icon_speaker_hover": "assets/volume-hover.svg",
+    "icon_speaker_pressed": "assets/volume-pressed.svg",
+    "icon_speaker_disabled": "assets/volume-disabled.svg",
+    "icon_muted_hover": "assets/mute-hover.svg",
+    "icon_muted_pressed": "assets/mute-pressed.svg",
+    "icon_muted_disabled": "assets/mute-disabled.svg",
+
+    "lcd_frame": "assets/lcd-frame.svg",
+    "panel_frame": "assets/panel-border.svg",
+    "slider_handle_grip": "assets/slider-handle-grip.svg",
+    "slider_handle": "assets/slider-handle.svg",
+    "runes": "assets/note-runes.svg"
+  },
+  "widgets": {
+    "lcd": {
+      "bezel": {
+        "gradient": [
+          {"position": 0.0, "color": "#BC8D51"},
+          {"position": 0.18, "color": "#59452E"},
+          {"position": 0.55, "color": "#251E18"},
+          {"position": 1.0, "color": "#A1763C"}
+        ],
+        "texture": "runes",
+        "texture_scale": 0.45,
+        "texture_alpha": 0.16
+      },
+      "frame_art": "lcd_frame",
+      "frame_slice": 6,
+      "well_color": "#0A1510",
+      "well_inset": 6,
+      "scanlines": true,
+      "scanline_color": "#1C2A1E",
+      "scanline_alpha": 0.13,
+      "scanline_spacing": 2,
+      "text_color": "#F5B83D"
+    },
+    "transport": {
+      "width": 44,
+      "height": 36,
+      "icon_size": 28
+    },
+    "slider": {
+      "handle_asset": "slider_handle_grip",
+      "groove_height": 6,
+      "handle_width": 16,
+      "handle_height": 24
+    },
+    "spectrum": {
+      "background": "#0A100C",
+      "border_top": "#7B5830",
+      "border_bottom": "#3A2C1C",
+      "bar_gap_px": 2,
+      "bar_min_height": 0,
+      "bar_gradient": [
+        {"position": 0.0, "color": "#A55F13"},
+        {"position": 1.0, "color": "#FFD06A"}
+      ],
+      "bar_gradient_alpha": 1.0,
+      "peak_indicator": true,
+      "peak_color": "#FFE3A1",
+      "peak_height": 2,
+      "peak_decay": 0.94
+    },
+    "playlist": {
+      "frame_art": "panel_frame",
+      "frame_slice": 10
+    }
+  }
+}

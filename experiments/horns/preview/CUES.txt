@@ -1,0 +1,73 @@
+The horn audition previews
+===========================
+
+Every candidate is 1.5 seconds apart.  The times below are the
+start of each one inside its preview.
+
+cold-init.wav  -  ColdSkul - the ritual begins
+      0.00s   a) cold-init-a-short-blast.wav   (0.94s)
+            the short blast the player made between two long calls; a whole call, and the shortest one in the recording
+      2.44s   b) cold-init-b-rising.wav   (1.48s)
+            the first call in the recording, up to the moment it is loudest
+      5.42s   c) cold-init-c-whole-call.wav   (2.10s)
+            the last call in the recording, whole, with its own ending
+
+cold-stage.wav  -  ColdSkul - a stage is done
+      0.00s   a) cold-stage-a-one-call.wav   (3.08s)
+            a single call, let go the way the horn lets go
+      4.58s   b) cold-stage-b-the-pair.wav   (3.44s)
+            the recording's own two-blast phrase: the short call and the long one that follows it
+      9.52s   c) cold-stage-c-the-war-horn.wav   (1.36s)
+            the war horn and its room, cut short so that it finishes inside the gap
+
+burn-init.wav  -  BurnSkul - the ritual begins
+      0.00s   a) burn-init-a-short.wav   (1.15s)
+            the dark horn, from its own attack, cut short
+      2.65s   b) burn-init-b-medium.wav   (1.60s)
+            the same call, a little longer
+      5.75s   c) burn-init-c-to-the-peak.wav   (2.10s)
+            the same call, through its peak
+
+burn-stage.wav  -  BurnSkul - a stage is done
+      0.00s   a) burn-stage-a-from-the-attack.wav   (2.90s)
+            the swell from its attack through its peak
+      4.40s   b) burn-stage-b-the-heavy-body.wav   (3.00s)
+            the heavy middle of the swell, cut out of it, with no rise
+      8.90s   c) burn-stage-c-the-war-horn.wav   (2.66s)
+            the war horn and its room - a rougher and older-sounding horn than the dark one
+
+cold-final.wav  -  ColdSkul - the last stage is done
+      0.00s   a) cold-final-a-one-long-call.wav   (3.04s)
+            the viking horn at full length
+      4.54s   b) cold-final-b-two-calls.wav   (7.66s)
+            the first two calls of the recording, with the real silence between them left in
+     13.70s   c) cold-final-c-the-war-horn.wav   (4.30s)
+            the war horn whole, with the reverberance it was recorded with
+
+burn-final.wav  -  BurnSkul - the last stage is done
+      0.00s   a) burn-final-a-the-peak.wav   (3.30s)
+            the dark horn through its peak
+      4.80s   b) burn-final-b-the-body.wav   (6.30s)
+            the whole body of the swell
+     12.60s   c) burn-final-c-the-whole-swell.wav   (11.90s)
+            the whole thing, through its long tail
+
+all-the-candidates.wav  -  every candidate, in order
+      0.00s   cold-init-a-short-blast.wav
+      2.44s   cold-init-b-rising.wav
+      5.42s   cold-init-c-whole-call.wav
+      9.02s   cold-stage-a-one-call.wav
+     13.60s   cold-stage-b-the-pair.wav
+     18.54s   cold-stage-c-the-war-horn.wav
+     21.40s   burn-init-a-short.wav
+     24.05s   burn-init-b-medium.wav
+     27.15s   burn-init-c-to-the-peak.wav
+     30.75s   burn-stage-a-from-the-attack.wav
+     35.15s   burn-stage-b-the-heavy-body.wav
+     39.65s   burn-stage-c-the-war-horn.wav
+     43.81s   cold-final-a-one-long-call.wav
+     48.35s   cold-final-b-two-calls.wav
+     57.51s   cold-final-c-the-war-horn.wav
+     63.31s   burn-final-a-the-peak.wav
+     68.11s   burn-final-b-the-body.wav
+     75.91s   burn-final-c-the-whole-swell.wav

@@ -1,0 +1,40 @@
+OldSkul Player is installed.
+
+It is in:
+
+    {app}
+
+You can start it from the Start menu, from the shortcut on your
+desktop if you asked for one, or by running oldskul.exe in that
+folder.
+
+
+WHERE IT KEEPS YOUR STUFF
+--------------------------
+
+OldSkul's own settings - the music it remembers, the playlists, the
+favourites, the volume, the window and the appearances you have
+found - live here:
+
+    %APPDATA%\OldSkulPlayer\
+
+That folder is yours.  The installer does not write to it, does not
+move it, and does not touch it when you uninstall: your music and
+your settings stay where they are.
+
+
+UNINSTALLING
+------------
+
+You can uninstall OldSkul from Windows' list of installed
+applications, in Settings > Apps.  The application files and the
+shortcuts go; your settings and your playlists stay.
+
+
+THE LIBRARIES
+-------------
+
+OldSkul runs on Qt, and on the FFmpeg libraries inside it.  Those
+libraries are under the _internal folder, as ordinary files, and the
+licence of the LGPL lets you replace them with a build of your own.
+THIRD-PARTY-NOTICES.txt, in the same folder, says how.

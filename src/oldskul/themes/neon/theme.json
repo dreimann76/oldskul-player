@@ -1,0 +1,112 @@
+{
+  "name": "neon",
+  "display_name": "OldSkul Neon",
+  "colors": {
+    "window_bg": "#0a0a12",
+    "panel_bg": "#12121c",
+    "text_primary": "#d8f4ff",
+    "text_secondary": "#6b8fa8",
+    "accent": "#00e5ff",
+    "button_bg": "#141426",
+    "button_hover_bg": "#1e1e38",
+    "button_pressed_bg": "#0c0c18",
+    "button_disabled_fg": "#3f4c58",
+    "button_disabled_bg": "#0f0f1a",
+    "border": "#23233d",
+    "menu_bg": "#0c0c16",
+    "status_bg": "#0c0c16",
+    "lcd_bg": "#04040c",
+    "lcd_fg": "#00e5ff",
+    "lcd_inset_top": "#0d0d1a",
+    "lcd_inset_bottom": "#1a1a30",
+    "scanline": "#00e5ff",
+    "slider_track": "#1a1a2e",
+    "slider_handle": "#00e5ff",
+    "spectrum_bg": "#04040c",
+    "peak_indicator": "#ff2e88"
+  },
+  "fonts": {
+    "ui_family": "Segoe UI, Inter, sans-serif",
+    "ui_size": 9,
+    "mono_family": "Consolas, Courier New, monospace",
+    "title_size": 14,
+    "time_size": 10,
+    "meta_size": 10
+  },
+  "assets": {
+    "background_tile": "background.svg",
+    "icon_prev": "icon_prev.svg",
+    "icon_play": "icon_play.svg",
+    "icon_pause": "icon_pause.svg",
+    "icon_stop": "icon_stop.svg",
+    "icon_next": "icon_next.svg",
+    "icon_speaker": "icon_speaker.svg",
+    "icon_muted": "icon_muted.svg",
+    "icon_prev_hover": "icon_prev_hover.svg",
+    "icon_play_hover": "icon_play_hover.svg",
+    "icon_play_pressed": "icon_play_pressed.svg",
+    "icon_stop_hover": "icon_stop_hover.svg",
+    "icon_speaker_hover": "icon_speaker_hover.svg",
+    "icon_muted_hover": "icon_muted_hover.svg",
+    "icon_pause_hover": "icon_pause_hover.svg",
+    "icon_next_hover": "icon_next_hover.svg",
+    "slider_track": "slider_track.svg",
+    "slider_handle": "slider_handle.svg",
+    "lcd_texture": "lcd_texture.svg"
+  },
+  "widgets": {
+    "lcd": {
+      "bezel": {
+        "gradient": [
+          {"position": 0.0, "color": "#141430"},
+          {"position": 0.5, "color": "#0d0d1c"},
+          {"position": 1.0, "color": "#1c1c38"}
+        ],
+        "border_top": "#00e5ff",
+        "border_bottom": "#ff2e88",
+        "border_width": 1,
+        "texture": "lcd_texture",
+        "texture_alpha": 1.0
+      },
+      "well_color": "#04040c",
+      "well_inset": 2,
+      "scanlines": true,
+      "scanline_color": "#00e5ff",
+      "scanline_alpha": 0.10,
+      "scanline_spacing": 3,
+      "text_color": "#7ff3ff"
+    },
+    "transport": {
+      "width": 52,
+      "height": 44,
+      "icon_size": 34
+    },
+    "slider": {
+      "track_asset": "slider_track",
+      "handle_asset": "slider_handle",
+      "groove_height": 8,
+      "handle_width": 16,
+      "handle_height": 16
+    },
+    "spectrum": {
+      "background": "#04040c",
+      "border_top": "#00e5ff",
+      "border_bottom": "#ff2e88",
+      "gradient": [
+        {"position": 0.0, "color": "#0a0a1a"},
+        {"position": 1.0, "color": "#141428"}
+      ],
+      "bar_gap_ratio": 0.16,
+      "bar_min_height": 0,
+      "bar_gradient": [
+        {"position": 0.0, "color": "#00e5ff"},
+        {"position": 1.0, "color": "#ff2e88"}
+      ],
+      "bar_gradient_alpha": 0.85,
+      "peak_indicator": true,
+      "peak_color": "#ff2e88",
+      "peak_height": 2,
+      "peak_decay": 0.94
+    }
+  }
+}

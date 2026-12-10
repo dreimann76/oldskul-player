@@ -1,0 +1,51 @@
+[
+  {
+    "name": "01_cold_wind_boosted.wav",
+    "duration_s": 6.99,
+    "peak_dbfs": -7.7,
+    "rms_dbfs": -24.5,
+    "notes": "Original layered wind, +25.8 dB, natural 7-second rise/fall, no added layers"
+  },
+  {
+    "name": "02_cold_blizzard_sweep.wav",
+    "duration_s": 3.91,
+    "peak_dbfs": -9.1,
+    "rms_dbfs": -25.5,
+    "notes": "Existing dramatic blizzard transition at reduced level for layering"
+  },
+  {
+    "name": "03_cold_wind_to_blizzard.wav",
+    "duration_s": 6.99,
+    "peak_dbfs": -1.9,
+    "rms_dbfs": -18.9,
+    "notes": "Wind rises into blizzard rush then fades. No horn mixed; ideal for ColdSkul reveal"
+  },
+  {
+    "name": "04_burn_crackling_fire.wav",
+    "duration_s": 5.03,
+    "peak_dbfs": -5.2,
+    "rms_dbfs": -27.0,
+    "notes": "5-second source crackling normalized with soft transient control; loopable bed candidate"
+  },
+  {
+    "name": "05_burn_ignition.wav",
+    "duration_s": 1.31,
+    "peak_dbfs": -2.7,
+    "rms_dbfs": -18.6,
+    "notes": "1.31-second ignition/flare, reduced peak, gentle boundaries"
+  },
+  {
+    "name": "06_burn_embers_extended.wav",
+    "duration_s": 12.4,
+    "peak_dbfs": -10.9,
+    "rms_dbfs": -32.8,
+    "notes": "12.4-second crossfaded fire crackle for longer cinematic; no horn"
+  },
+  {
+    "name": "07_burn_ignition_to_embers.wav",
+    "duration_s": 12.4,
+    "peak_dbfs": -1.7,
+    "rms_dbfs": -25.0,
+    "notes": "12.4-second ignition, crackling flame, fade to embers; no horn, designed as layering bed"
+  }
+]

@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+pytest-qt>=4.4
+# The rune transplant's tooling only; the player itself does not use it.
+opencv-python-headless>=4.9
+numpy>=1.26

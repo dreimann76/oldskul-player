@@ -1,0 +1,7 @@
+# Build-time dependencies for PyInstaller packaging (Phase 5).
+#
+# Not needed to run or test the app; only used by scripts/build.ps1.
+# The build script installs these on first run, so this file is
+# documentation for anyone who wants to set up a build environment
+# outside of build.ps1.
+pyinstaller>=6.0

@@ -1,0 +1,301 @@
+{
+  "master": {
+    "width": 1312,
+    "height": 1199
+  },
+  "donor": {
+    "path": "C:\\Dev\\oldskul-player\\dist\\Bronze Rune Skull with Glowing Futhark Jaw.png",
+    "width": 1448,
+    "height": 1086
+  },
+  "targets": [
+    {
+      "name": "othala",
+      "kind": "jaw",
+      "master_box": [
+        371,
+        1032,
+        37,
+        62
+      ],
+      "donor_origin": [
+        480,
+        914
+      ],
+      "donor_size": [
+        33,
+        46
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.121212121212121,
+        1.3478260869565217
+      ],
+      "overlap": 0.5460251046025104,
+      "depth": 3.6935999393463135,
+      "pasted": [
+        370,
+        406,
+        1031,
+        1092
+      ],
+      "tooth": [
+        317,
+        443
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "laguz",
+      "kind": "jaw",
+      "master_box": [
+        470,
+        1048,
+        21,
+        62
+      ],
+      "donor_origin": [
+        559,
+        919
+      ],
+      "donor_size": [
+        24,
+        55
+      ],
+      "angle": 0.0,
+      "fit": [
+        0.875,
+        1.1272727272727272
+      ],
+      "overlap": 0.6599713055954088,
+      "depth": 2.865000009536743,
+      "pasted": [
+        470,
+        490,
+        1047,
+        1108
+      ],
+      "tooth": [
+        441,
+        506
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "dagaz",
+      "kind": "jaw",
+      "master_box": [
+        531,
+        1052,
+        42,
+        66
+      ],
+      "donor_origin": [
+        619,
+        928
+      ],
+      "donor_size": [
+        40,
+        52
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.05,
+        1.2692307692307692
+      ],
+      "overlap": 0.7853926963481741,
+      "depth": 1.909999966621399,
+      "pasted": [
+        530,
+        571,
+        1051,
+        1116
+      ],
+      "tooth": [
+        509,
+        588
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "sowilo",
+      "kind": "jaw",
+      "master_box": [
+        642,
+        1054,
+        29,
+        60
+      ],
+      "donor_origin": [
+        714,
+        931
+      ],
+      "donor_size": [
+        20,
+        49
+      ],
+      "angle": 6.0,
+      "fit": [
+        1.1594280491587143,
+        1.180587780747385
+      ],
+      "overlap": 0.5427027027027027,
+      "depth": 2.738600015640259,
+      "pasted": [
+        644,
+        666,
+        1054,
+        1111
+      ],
+      "tooth": [
+        600,
+        706
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "kaunan",
+      "kind": "jaw",
+      "master_box": [
+        726,
+        1054,
+        49,
+        68
+      ],
+      "donor_origin": [
+        794,
+        932
+      ],
+      "donor_size": [
+        28,
+        51
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.75,
+        1.3333333333333333
+      ],
+      "overlap": 0.7145593869731801,
+      "depth": 2.865000009536743,
+      "pasted": [
+        725,
+        773,
+        1053,
+        1120
+      ],
+      "tooth": [
+        718,
+        797
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "uruz",
+      "kind": "jaw",
+      "master_box": [
+        812,
+        1050,
+        37,
+        62
+      ],
+      "donor_origin": [
+        862,
+        925
+      ],
+      "donor_size": [
+        32,
+        51
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.15625,
+        1.2156862745098038
+      ],
+      "overlap": 0.4641434262948207,
+      "depth": 2.865000009536743,
+      "pasted": [
+        811,
+        847,
+        1049,
+        1110
+      ],
+      "tooth": [
+        803,
+        869
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "laguz",
+      "kind": "jaw",
+      "master_box": [
+        904,
+        1034,
+        21,
+        62
+      ],
+      "donor_origin": [
+        940,
+        916
+      ],
+      "donor_size": [
+        20,
+        51
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.05,
+        1.2156862745098038
+      ],
+      "overlap": 0.8177641653905053,
+      "depth": 0.9549999833106995,
+      "pasted": [
+        903,
+        923,
+        1033,
+        1094
+      ],
+      "tooth": [
+        869,
+        989
+      ],
+      "inside_tooth": true,
+      "transplanted": true
+    },
+    {
+      "name": "dagaz",
+      "kind": "crown",
+      "master_box": [
+        892,
+        198,
+        50,
+        78
+      ],
+      "donor_origin": [
+        928,
+        178
+      ],
+      "donor_size": [
+        48,
+        65
+      ],
+      "angle": 0.0,
+      "fit": [
+        1.0416666666666667,
+        1.2
+      ],
+      "overlap": 0.7260700389105058,
+      "depth": 4.648600101470947,
+      "pasted": null,
+      "tooth": null,
+      "inside_tooth": null,
+      "transplanted": false
+    }
+  ]
+}

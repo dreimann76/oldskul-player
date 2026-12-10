@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "source": {
+    "width": 1312,
+    "height": 1199,
+    "artwork": "skull_base.png"
+  },
+  "default_width": 500,
+  "scales": [0.75, 1.0, 1.25, 1.5],
+  "silhouette": {
+    "mask": "derived/skull_silhouette.png",
+    "alpha_threshold": 128
+  },
+  "eye_masks": {
+    "left": {
+      "region": "eye_left_mask",
+      "file": "masks/eye_left.png",
+      "letterform": "masks/eye_left_letterform.png"
+    },
+    "right": {
+      "region": "eye_right_mask",
+      "file": "masks/eye_right.png",
+      "letterform": "masks/eye_right_letterform.png"
+    }
+  },
+  "regions": {
+    "drag_forehead": {
+      "kind": "rect",
+      "role": "drag",
+      "points": [[250, 20], [1080, 285]],
+      "label": "Drag"
+    },
+
+    "forehead_note": {
+      "kind": "rect",
+      "role": "decorative",
+      "points": [[590, 125], [707, 264]],
+      "label": "Forehead note"
+    },
+
+    "control_prev": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[375, 845], [470, 948]],
+      "label": "Previous"
+    },
+    "control_play_pause": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[485, 845], [645, 948]],
+      "label": "Play/Pause"
+    },
+    "control_stop": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[656, 845], [832, 948]],
+      "label": "Stop"
+    },
+    "control_next": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[836, 845], [948, 948]],
+      "label": "Next"
+    },
+    "control_shuffle": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[132, 618], [198, 702]],
+      "label": "Shuffle"
+    },
+    "control_repeat": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[1120, 592], [1215, 690]],
+      "label": "Repeat"
+    },
+    "control_volume": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[115, 785], [210, 875]],
+      "label": "Volume"
+    },
+    "control_mute": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[208, 876], [268, 962]],
+      "label": "Mute"
+    },
+    "control_seek": {
+      "kind": "rect",
+      "role": "control",
+      "points": [[370, 966], [922, 1018]],
+      "label": "Seek"
+    },
+
+    "glyph_play_pause": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[540, 876], [596, 940]],
+      "label": "Play/Pause glyph"
+    },
+    "glyph_stop": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[724, 882], [768, 926]],
+      "label": "Stop glyph"
+    },
+    "glyph_shuffle": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[135, 631], [187, 664]],
+      "label": "Shuffle glyph"
+    },
+    "glyph_repeat": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[1126, 630], [1176, 668]],
+      "label": "Repeat glyph"
+    },
+    "glyph_mute": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[226, 918], [247, 956]],
+      "label": "Mute glyph"
+    },
+    "glyph_mute_waves": {
+      "kind": "rect",
+      "role": "glyph",
+      "points": [[249, 910], [280, 964]],
+      "label": "Mute sound waves"
+    },
+    "seek_track": {
+      "kind": "rect",
+      "role": "track",
+      "points": [[386, 980], [922, 1014]],
+      "label": "Seek track"
+    },
+    "seek_groove": {
+      "kind": "rect",
+      "role": "track",
+      "points": [[386, 964], [918, 1030]],
+      "label": "Seek groove"
+    },
+    "seek_handle": {
+      "kind": "rect",
+      "role": "marker",
+      "points": [[628.05, 972.85], [667.95, 1021.15]],
+      "label": "Seek handle"
+    },
+    "seek_marker_baked": {
+      "kind": "rect",
+      "role": "decorative",
+      "points": [[618, 956], [692, 1032]],
+      "label": "Baked marker"
+    },
+    "volume_scale": {
+      "kind": "arc",
+      "role": "gauge",
+      "points": [[196, 831], [76, 76], [-86, 158]],
+      "label": "Volume scale"
+    },
+
+    "eye_left_mask": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[403, 500], [170, 152]],
+      "label": "Left eye"
+    },
+    "eye_right_mask": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[908, 525], [175, 155]],
+      "label": "Right eye"
+    },
+
+    "light_left": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[395, 500], [255, 215]],
+      "label": "Left light"
+    },
+    "light_right": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[905, 520], [260, 220]],
+      "label": "Right light"
+    },
+    "brow_left": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[400, 372], [190, 58]],
+      "label": "Left brow"
+    },
+    "brow_right": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[905, 396], [195, 60]],
+      "label": "Right brow"
+    },
+    "nasal_light": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[655, 545], [140, 150]],
+      "label": "Nasal light"
+    },
+    "nasal_aperture": {
+      "kind": "ellipse",
+      "role": "mask",
+      "points": [[655, 575], [62, 80]],
+      "label": "Nasal aperture"
+    },
+    "marquee_left": {
+      "kind": "arc",
+      "role": "path",
+      "points": [[448, 366], [229, 229], [152, -96]],
+      "label": "Marquee"
+    },
+    "zone_left_text": {
+      "kind": "ellipse",
+      "role": "text",
+      "points": [[407, 533], [84, 81]],
+      "label": "Left eye text"
+    },
+
+    "zone_right_time": {
+      "kind": "rect",
+      "role": "text",
+      "points": [[845, 462], [1092, 502]],
+      "label": "Time"
+    },
+    "zone_right_format": {
+      "kind": "rect",
+      "role": "text",
+      "points": [[790, 556], [975, 588]],
+      "label": "Format"
+    },
+    "zone_right_stereo": {
+      "kind": "rect",
+      "role": "text",
+      "points": [[948, 386], [1072, 418]],
+      "label": "Stereo"
+    }
+  }
+}

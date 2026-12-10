@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oldskul"
+version = "1.0.0"
+description = "OldSkul Player - a retro-inspired, skinnable desktop music player"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11,<3.14"
+authors = [{name = "Dave"}]
+keywords = ["mp3", "audio", "player", "retro", "winamp", "music", "desktop"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+dependencies = [
+    "PySide6>=6.7,<6.13",
+    # The audio tag reader.  TinyTag is MIT licensed; Mutagen, which it
+    # replaced, is GPL, and a copyleft library inside the shipped
+    # executable would make the whole of the player a GPL work.
+    "tinytag>=2.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-qt>=4.4",
+]
+# Windows media controls (SMTC).  Windows only, and entirely optional:
+# the player starts and runs exactly as it always has without these,
+# and simply does not join the media flyout.
+#
+# The versions are the ones the spike verified on Python 3.12.  The
+# winrt-runtime package is the only compiled part, and it publishes a
+# cp312 wheel.
+windows-media = [
+    "winrt-Windows.Media>=4",
+    "winrt-Windows.Media.Playback>=4",
+    "winrt-Windows.Foundation>=4",
+    # Reads the sessions Windows knows about.  The player does not
+    # need it to join them, but it is how a session is checked, and
+    # how the player would ever ask what else is playing.
+    "winrt-Windows.Media.Control>=4",
+]
+
+[project.scripts]
+oldskul = "oldskul.app:main"
+
+[project.urls]
+Homepage = "https://github.com/dreimann76/oldskul-player"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"oldskul.themes.classic" = ["*.svg", "*.json"]
+"oldskul.themes.neon" = ["*.svg", "*.json"]
+"oldskul.themes.relic" = ["*.svg", "*.json", "*.md", "assets/*"]
+"oldskul" = ["*.png", "*.ico"]
+# The Skull Relic runtime artwork and its layout. The design reference
+# (skull_reference.png) is deliberately not shipped - it is a
+# development aid, not something the running app needs.
+"oldskul.skull" = [
+    "assets/skull_relic/skull_base.png",
+    "assets/skull_relic/skull_layout.json",
+    "assets/skull_relic/seek_handle.svg",
+    "assets/skull_relic/heart_bronze.png",
+    "assets/skull_relic/masks/*",
+    "assets/skull_relic/derived/*",
+    "assets/skull_relic/sounds/bell/*.wav",
+    "assets/skull_relic/sounds/shofar/*.wav",
+    "assets/skull_relic/sounds/wrong/*.wav",
+    "assets/skull_relic/sounds/chime/*.wav",
+    "assets/skull_relic/sounds/awakening/*.wav",
+    # The credits for the sounds, so that they travel with them.
+    "assets/skull_relic/sounds/*.md",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
